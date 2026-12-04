@@ -1,0 +1,6 @@
+rfdetr
+torch
+roboflow
+supervision
+opencv-python
+numpy
