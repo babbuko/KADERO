@@ -72,3 +72,5 @@ KADERO operates as a multi-component pipeline:
 * **Data & Version Control:** Roboflow, Git, GitHub
 * **Compute:** Google Colab (Free T4 GPU), Local Laptop
 * **Budget:** **$0.00 (100% Free Tier)**
+
+Update now: Project summary, dataset details (safety-equipment-monitor v1, 2,750 images, 1,925/550/275 split, 9 classes, unverified labels / no safety-glasses class), setup/run steps, and what changed from the blueprint (custom CNN $\rightarrow$ RF-DETR Nano).
