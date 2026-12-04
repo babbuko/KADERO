@@ -1,1 +1,11 @@
-
+{
+  "split": "test",
+  "images": 275,
+  "checkpoint": "checkpoint_best_total.pth",
+  "prediction_score_cutoff": 0.001,
+  "evaluator": "supervision MeanAveragePrecision",
+  "supervision_version": "0.32.3",
+  "map50": 0.8296763241010318,
+  "map50_95": 0.4979827812698517,
+  "map75": 0.5519640458423984
+}

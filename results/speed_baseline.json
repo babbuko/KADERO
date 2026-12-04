@@ -1,1 +1,9 @@
-
+{
+  "hardware": "Tesla T4",
+  "images": 30,
+  "mean_predict_ms": 25.696331033304887,
+  "median_predict_ms": 23.104633999992075,
+  "sequential_predict_fps": 38.91606154605905,
+  "mode": "existing unoptimized detector.predict",
+  "excludes": "disk loading, camera capture, tracking, drawing, display"
+}
