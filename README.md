@@ -98,3 +98,6 @@ Measured on 30 preloaded test images on a Colab T4 GPU using unoptimized detecto
 Explicitly note that this excludes disk I/O, live camera capture, tracking, and drawing/UI overhead.
 
 Sample Results & Edge Cases: Mention r2.png / first_test_prediction.jpg for normal PPE detections, r1.png for overlapping labels/crowded framing, and r4.png / r3.png / r5.png for out-of-domain and novelty edge cases.
+| :--- | :--- | :--- |
+## 💻 DEMO
+https://drive.google.com/file/d/1ICkOZ_-o7gfeaj9LfUhgBxQcG3CUPohD/view?usp=sharing
