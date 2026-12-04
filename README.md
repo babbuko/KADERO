@@ -74,3 +74,27 @@ KADERO operates as a multi-component pipeline:
 * **Budget:** **$0.00 (100% Free Tier)**
 
 Update now: Project summary, dataset details (safety-equipment-monitor v1, 2,750 images, 1,925/550/275 split, 9 classes, unverified labels / no safety-glasses class), setup/run steps, and what changed from the blueprint (custom CNN $\rightarrow$ RF-DETR Nano).
+
+nclude these exact sections and numbers:
+
+Project Title & Overview: KADERO — Tier 2 PPE compliance detection system using a fine-tuned RF-DETR Nano (30.2M parameters) object detection model on still images.
+
+Scope Change: Scoped from live video and tracking to still-image inference so the core trained model, evaluation metrics, speed baseline, and demo could be reliably completed and verified on schedule. Live video and tracking are deferred to future work.
+
+Dataset: Roboflow safety-equipment-monitor (ID Jbo2wVnzMNpfBxkFmVHI), Version 1, 2,750 total images split into 1,925 train / 550 validation / 275 test across 9 unchanged classes (no safety-glasses class; annotations unverified; duplicate/leakage audit not yet performed).
+
+Training & Evaluation Results:
+
+Trained for 15 epochs on a Colab T4 GPU, saving best weights to Google Drive (/content/drive/MyDrive/KADERO/rfdetr_nano_baseline, including checkpoint_best_total.pth and checkpoint_best_ema.pth).
+
+Validation: 80.54% mAP@0.50, 48.69% mAP@0.50:95, 78.78% precision, 77.71% recall.
+
+Held-Out Test (275 images, score cutoff 0.001): 82.97% mAP@0.50 (exceeds the 75% target), 49.80% mAP@0.50:95, 55.20% mAP@0.75 (results/test_metrics.json).
+
+Inference Speed Baseline:
+
+Measured on 30 preloaded test images on a Colab T4 GPU using unoptimized detector.predict (5 warm-up runs, torch.cuda.synchronize()): 25.7 ms mean, 23.1 ms median, 38.9 FPS sequential prediction rate (results/speed_baseline.json).
+
+Explicitly note that this excludes disk I/O, live camera capture, tracking, and drawing/UI overhead.
+
+Sample Results & Edge Cases: Mention r2.png / first_test_prediction.jpg for normal PPE detections, r1.png for overlapping labels/crowded framing, and r4.png / r3.png / r5.png for out-of-domain and novelty edge cases.
